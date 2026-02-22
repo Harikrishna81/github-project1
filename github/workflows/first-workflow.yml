@@ -1,0 +1,20 @@
+name: First Workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Print greetings
+        run: echo "Hello World"
+
+      - name: Print Goodbye Message
+        run: |
+          echo "This is my first GitHub Action"
+          echo "Workflow executed successfully"
